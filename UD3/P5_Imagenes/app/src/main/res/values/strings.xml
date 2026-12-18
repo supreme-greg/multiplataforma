@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">P5 Imágenes</string>
+    <string name="info">%1$d x %2$d px · %3$d KB en memoria</string>
+    <string name="original">Original</string>
+    <string name="gris">Escala de grises</string>
+    <string name="sepia">Sepia</string>
+    <string name="invertir">Invertir</string>
+    <string name="rotar">Rotar 90°</string>
+    <string name="elegir">Elegir foto</string>
+    <string name="comparar">Comparar y guardar</string>
+    <string name="brillo">Brillo: %1$d</string>
+    <string name="contraste">Contraste: %1$.2f</string>
+    <string name="comparando">Codificando JPEG, PNG y WebP…</string>
+    <string name="titulo_comparativa">Toca una fila para guardarla en Pictures/UD3</string>
+    <string name="cerrar">Cerrar</string>
+    <string name="guardado">Guardado en %1$s</string>
+    <string name="error_guardar">No se pudo guardar la imagen</string>
+    <string name="sin_permiso">Sin permiso para escribir en la galería</string>
+    <string name="desc_imagen">Imagen que se está editando</string>
+</resources>

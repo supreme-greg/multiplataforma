@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">P3 Vídeo</string>
+    <string name="estado">Estado: %1$s</string>
+    <string name="estado_inactivo">Inactivo</string>
+    <string name="estado_cargando">Cargando…</string>
+    <string name="estado_listo">Listo</string>
+    <string name="estado_terminado">Terminado</string>
+    <string name="anterior">Anterior</string>
+    <string name="siguiente">Siguiente</string>
+    <string name="reintentar">Reintentar</string>
+    <string name="titulo_local">Vídeo local · res/raw (con subtítulos VTT)</string>
+    <string name="titulo_red">Vídeo en red · progresivo por HTTPS</string>
+    <string name="error_red">No hay conexión a Internet. Comprueba la red e inténtalo de nuevo.</string>
+    <string name="error_servidor">No se ha podido acceder al vídeo en el servidor.</string>
+    <string name="error_formato">Este vídeo no se puede reproducir en el dispositivo.</string>
+    <string name="error_generico">Ha ocurrido un error al reproducir el vídeo.</string>
+</resources>

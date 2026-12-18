@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">P4 Cámara</string>
+    <string name="esperando">Esperando permiso de cámara…</string>
+    <string name="sin_permiso">Sin permiso de cámara: no se puede mostrar la vista previa</string>
+    <string name="camara_lista">Cámara lista</string>
+    <string name="camara_error">No se pudo abrir la cámara</string>
+    <string name="hacer_foto">Hacer foto</string>
+    <string name="foto_guardada">Guardada: %1$s (%2$d KB)</string>
+    <string name="foto_error">No se pudo guardar la foto</string>
+    <string name="desc_miniatura">Miniatura de la última foto</string>
+
+    <!-- Audio -->
+    <string name="grabar">Grabar</string>
+    <string name="parar">Parar</string>
+    <string name="escuchar">Escuchar última nota</string>
+    <string name="detener_audio">Detener reproducción</string>
+    <string name="crono_inicial">00:00</string>
+    <string name="audio_estado_inicial">Sin notas de voz todavía</string>
+    <string name="audio_grabando">Grabando…</string>
+    <string name="nota_guardada">Nota: %1$s (%2$d KB)</string>
+    <string name="nota_descartada">Grabación de menos de 1 s: descartada</string>
+    <string name="nota_error">No se pudo grabar el audio</string>
+    <string name="reproduciendo">Reproduciendo %1$s</string>
+    <string name="reproduccion_error">No se pudo reproducir la nota</string>
+    <string name="desc_nivel">Nivel de sonido del micrófono</string>
+    <string name="sin_permiso_audio">Sin permiso de micrófono: no se puede grabar. Puedes volver a intentarlo con Grabar.</string>
+    <string name="permiso_titulo">Permiso de micrófono</string>
+    <string name="permiso_explicacion">Para grabar notas de voz la app necesita usar el micrófono. Sin este permiso no es posible grabar; la cámara y las fotos siguen funcionando.</string>
+    <string name="permiso_explicacion_ajustes">El permiso de micrófono está bloqueado. Para grabar, actívalo en los ajustes de la app.</string>
+    <string name="continuar">Continuar</string>
+    <string name="ajustes">Ajustes</string>
+    <string name="cancelar">Ahora no</string>
+</resources>

@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">P1 Sonidos</string>
+    <string name="titulo_efectos">Efectos · SoundPool</string>
+    <string name="efectos_cargando">Cargando efectos…</string>
+    <string name="efectos_listos">Efectos listos: %1$d/3</string>
+    <string name="beep">Beep</string>
+    <string name="boing">Boing</string>
+    <string name="tambor">Tambor</string>
+    <string name="velocidad_valor">Velocidad de los efectos: %1$.1fx</string>
+    <string name="velocidad_valor_inicial">Velocidad de los efectos: 1,0x</string>
+    <string name="desc_velocidad">Velocidad de los efectos, de 0,5x a 2,0x</string>
+    <string name="titulo_musica">Música · MediaPlayer</string>
+    <string name="musica_inicial">Música: en pausa</string>
+    <string name="musica_estado">Música: %1$s</string>
+    <string name="estado_sonando">sonando</string>
+    <string name="estado_en_pausa">en pausa</string>
+    <string name="play">Play</string>
+    <string name="pausa">Pausa</string>
+    <string name="volumen_porcentaje">Volumen: %1$d%%</string>
+    <string name="volumen_porcentaje_inicial">Volumen: 100%</string>
+    <string name="desc_volumen">Volumen de la música, de 0 a 100</string>
+    <string name="silencio">Silencio</string>
+</resources>

@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- ===== Nivel 1 · Efectos (SoundPool) ===== -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/titulo_efectos"
+            android:textAppearance="?attr/textAppearanceHeadline6" />
+
+        <TextView
+            android:id="@+id/txtEfectos"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="@string/efectos_cargando" />
+
+        <!-- Botones grandes: altura 96 dp (>= 80 dp). Sin insets para que la altura visible sea la real -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnBeep"
+                android:layout_width="0dp"
+                android:layout_height="96dp"
+                android:layout_marginEnd="8dp"
+                android:layout_weight="1"
+                android:insetTop="0dp"
+                android:insetBottom="0dp"
+                android:minHeight="96dp"
+                android:text="@string/beep"
+                android:textSize="18sp" />
+
+            <Button
+                android:id="@+id/btnBoing"
+                android:layout_width="0dp"
+                android:layout_height="96dp"
+                android:layout_marginEnd="8dp"
+                android:layout_weight="1"
+                android:insetTop="0dp"
+                android:insetBottom="0dp"
+                android:minHeight="96dp"
+                android:text="@string/boing"
+                android:textSize="18sp" />
+
+            <Button
+                android:id="@+id/btnTambor"
+                android:layout_width="0dp"
+                android:layout_height="96dp"
+                android:layout_weight="1"
+                android:insetTop="0dp"
+                android:insetBottom="0dp"
+                android:minHeight="96dp"
+                android:text="@string/tambor"
+                android:textSize="18sp" />
+        </LinearLayout>
+
+        <!-- ===== Reto · velocidad de los efectos ===== -->
+        <TextView
+            android:id="@+id/txtVelocidad"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="@string/velocidad_valor_inicial" />
+
+        <!-- max=15 -> 0,5x + progreso*0,1 = 0,5x .. 2,0x; progreso 5 = 1,0x -->
+        <SeekBar
+            android:id="@+id/seekVelocidad"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:contentDescription="@string/desc_velocidad"
+            android:max="15"
+            android:progress="5" />
+
+        <!-- ===== Nivel 2 · Música (MediaPlayer) ===== -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="32dp"
+            android:text="@string/titulo_musica"
+            android:textAppearance="?attr/textAppearanceHeadline6" />
+
+        <TextView
+            android:id="@+id/txtMusica"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="@string/musica_inicial" />
+
+        <Button
+            android:id="@+id/btnPlayPausa"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:minHeight="56dp"
+            android:text="@string/play" />
+
+        <TextView
+            android:id="@+id/txtVolumen"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="@string/volumen_porcentaje_inicial" />
+
+        <SeekBar
+            android:id="@+id/seekVolumen"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:contentDescription="@string/desc_volumen"
+            android:max="100"
+            android:progress="100" />
+
+        <!-- ===== Reto · Silencio ===== -->
+        <com.google.android.material.switchmaterial.SwitchMaterial
+            android:id="@+id/switchSilencio"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:minHeight="48dp"
+            android:text="@string/silencio" />
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,11 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:02.500
+Bienvenido a la demo de la práctica P3.
+
+00:00:02.800 --> 00:00:05.000
+Este vídeo está guardado en res/raw
+y se reproduce con Media3 ExoPlayer.
+
+00:00:05.300 --> 00:00:07.800
+Estos subtítulos están en formato WebVTT.
